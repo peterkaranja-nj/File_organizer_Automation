@@ -60,19 +60,19 @@ Installation
 Clone the repository:
 
 ```
-git clone https://github.com/yourusername/file-organizer-python.git
+git clone https://github.com/yourusername/file_organizer_Automation.git
 ```
 
 Navigate into the project folder:
 
 ```
-cd file-organizer-python
+cd file_organizer_Automation
 ```
 
 Run the script:
 
 ```
-python organizer.py
+file_organizer.py
 ```
 
 Enter the directory path you want to organize when prompted.
